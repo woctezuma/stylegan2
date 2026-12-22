@@ -13,7 +13,7 @@ or:
 ```bash
 python project_images.py aligned_images/ generated_images_tiled/ --video True --video-mode 2
 ```
-2. Or `--no-tiled`
+3. Or `--no-tiled`
 
 This is the projector suggested in [`rolux/stylegan2encoder`](https://github.com/rolux/stylegan2encoder), using `W(18, 512)`.
 
@@ -25,6 +25,7 @@ or:
 ```bash
 python project_images.py aligned_images/ generated_images_no_tiled/ --video True --video-mode 2 --no-tiled
 ```
+Note: the `--tiled`/`--no-tiled` option is only supported by `project_images.py`. `run_projector.py` is the original script from [NVlabs' repository](https://github.com/NVlabs/stylegan2), without the tiled option.
 ### Credits
 This fork [`woctezuma/stylegan2/tree/tiled-projector`](https://github.com/woctezuma/stylegan2/tree/tiled-projector) is created in the context of:
 -   [`woctezuma/stylegan2-projecting-images`](https://github.com/woctezuma/stylegan2-projecting-images)
