@@ -11,11 +11,13 @@ import dnnlib.tflib as tflib
 
 from training import misc
 
+VGG16_PKL_URL = 'https://nvlabs-fi-cdn.nvidia.com/stylegan/networks/metrics/vgg16_zhang_perceptual.pkl'
+
 #----------------------------------------------------------------------------
 
 class Projector:
     def __init__(self,
-        vgg16_pkl                       = 'https://nvlabs-fi-cdn.nvidia.com/stylegan/networks/metrics/vgg16_zhang_perceptual.pkl',
+        vgg16_pkl                       = VGG16_PKL_URL,
         num_steps                       = 1000,
         initial_learning_rate           = 0.1,
         initial_noise_factor            = 0.05,
